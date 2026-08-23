@@ -1,0 +1,58 @@
+<section class="gallery-head page-shell">
+  <div>
+    <span class="eyebrow">Archivo desbloqueado</span>
+    <h1 class="display-title">Biblioteca<br /><em>retro.</em></h1>
+    <p class="lead">
+      Títulos clásicos y ofertas obtenidos en tiempo real desde la API pública de CheapShark.
+    </p>
+  </div>
+  <form class="search" (ngSubmit)="search()">
+    <label for="game-search">Buscar videojuego</label>
+    <div>
+      <input
+        id="game-search"
+        name="query"
+        [(ngModel)]="query"
+        placeholder="DOOM, Sonic, Tomb Raider..."
+      /><button type="submit">Buscar</button>
+    </div>
+  </form>
+</section>
+<section class="collection page-shell">
+  @if (loading()) {
+    <div class="status">
+      <span class="loader"></span>
+      <p>Cargando cartuchos...</p>
+    </div>
+  } @else if (error()) {
+    <div class="status">
+      <p>La consola no pudo conectarse.</p>
+      <button class="primary-link" (click)="retry()">Reintentar</button>
+    </div>
+  } @else if (games().length === 0) {
+    <div class="status"><p>GAME OVER: no encontramos ese título.</p></div>
+  } @else {
+    <div class="game-grid">
+      @for (game of games(); track game.id; let position = $index) {
+        <article class="game-card">
+          <div class="cover">
+            <img
+              src="{{ game.imageUrl }}"
+              alt="Portada de {{ game.title }}"
+              loading="lazy"
+            />
+            <span>{{ game.year }}</span>
+          </div>
+          <div class="game-info">
+            <span class="number">{{ (position + 1).toString().padStart(2, '0') }}</span>
+            <h2>{{ game.title }}</h2>
+            <div class="stats">
+              <span>PRECIO {{ game.price }}</span
+              ><span>PUNTOS {{ game.score || 'N/A' }}</span>
+            </div>
+          </div>
+        </article>
+      }
+    </div>
+  }
+</section>

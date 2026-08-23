@@ -1,0 +1,93 @@
+.login-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: calc(100vh - 75px);
+}
+.visual {
+  align-items: center;
+  background: radial-gradient(circle at center, #2a1850, #080b16 65%);
+  border-right: 1px solid var(--line);
+  display: flex;
+  justify-content: center;
+  padding: 3rem;
+}
+.login-art {
+  text-align: center;
+}
+.invader {
+  color: var(--neon);
+  filter: drop-shadow(0 0 18px rgba(69, 243, 255, 0.5));
+  font-family: monospace;
+  font-size: clamp(3rem, 8vw, 7rem);
+  font-weight: 900;
+  letter-spacing: -0.18em;
+  line-height: 0.65;
+  margin-bottom: 3rem;
+}
+.login-art span {
+  color: var(--pink);
+  display: block;
+  font-family: var(--pixel);
+  font-size: 0.65rem;
+  margin-bottom: 1rem;
+}
+.login-art strong {
+  animation: blink 1s steps(2) infinite;
+  font-family: var(--pixel);
+  font-size: 1.4rem;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.panel {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+}
+form {
+  display: grid;
+  gap: 1.35rem;
+  max-width: 430px;
+  width: 100%;
+}
+h1 {
+  font-family: var(--pixel);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.35;
+  margin: 0.5rem 0;
+}
+h1 em {
+  color: var(--pink);
+  font-style: normal;
+}
+.hint {
+  color: var(--muted);
+  margin: 0;
+}
+.credentials {
+  background: #11172b;
+  border-left: 3px solid var(--neon);
+  font-size: 0.82rem;
+  padding: 0.9rem 1rem;
+}
+.credentials strong {
+  color: var(--neon);
+  font-family: var(--pixel);
+  font-size: 0.48rem;
+}
+.primary-link {
+  justify-self: start;
+  margin-top: 0.5rem;
+}
+@media (max-width: 760px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+  .visual {
+    min-height: 350px;
+  }
+}

@@ -1,0 +1,41 @@
+<section class="login-page">
+  <div class="visual">
+    <div class="login-art">
+      <div class="invader">▟██▙<br />████<br />▜▛▜▛</div>
+      <span>PLAYER 01</span><strong>READY?</strong>
+    </div>
+  </div>
+  <div class="panel">
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <span class="eyebrow">Zona restringida</span>
+      <h1>Inserta tu<br /><em>código.</em></h1>
+      <p class="hint">Usa las credenciales de demostración para entrar a la biblioteca.</p>
+      <div class="credentials">
+        <strong>PLAYER:</strong> admin &nbsp;·&nbsp; <strong>CODE:</strong> arcade84
+      </div>
+      <div class="field">
+        <label for="user">Jugador</label
+        ><input id="user" formControlName="user" autocomplete="username" />
+        @if (form.controls.user.touched && form.controls.user.invalid) {
+          <small class="error">El jugador es obligatorio.</small>
+        }
+      </div>
+      <div class="field">
+        <label for="password">Código</label
+        ><input
+          id="password"
+          type="password"
+          formControlName="password"
+          autocomplete="current-password"
+        />
+        @if (form.controls.password.touched && form.controls.password.invalid) {
+          <small class="error">El código es obligatorio.</small>
+        }
+      </div>
+      @if (invalidCredentials()) {
+        <p class="error" role="alert">GAME OVER: credenciales incorrectas.</p>
+      }
+      <button class="primary-link" type="submit">Press start</button>
+    </form>
+  </div>
+</section>

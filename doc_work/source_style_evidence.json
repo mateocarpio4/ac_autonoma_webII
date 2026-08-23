@@ -1,0 +1,83 @@
+{
+  "input": "C:\\Users\\ASUS\\Downloads\\TAREAS_AUTONOMAS.docx",
+  "fonts_by_char_count": {},
+  "direct_run_formatting_runs": 27,
+  "direct_paragraph_formatting_paragraphs": 10,
+  "heading_like_paragraphs_not_heading_style": [
+    {
+      "para_index": 2,
+      "text": "TAREA AUTONOMA",
+      "style": "Normal"
+    },
+    {
+      "para_index": 20,
+      "text": "Nivel: 2",
+      "style": "Body Text"
+    },
+    {
+      "para_index": 22,
+      "text": "Docente: Ing. Santiago Chasiluisa",
+      "style": "Body Text"
+    }
+  ],
+  "examples": {
+    "direct_run_formatting": [
+      {
+        "para_index": 2,
+        "run_text": "TAREA AUTONOMA",
+        "style": "Normal"
+      },
+      {
+        "para_index": 3,
+        "run_text": "Tema",
+        "style": "Heading 5"
+      },
+      {
+        "para_index": 3,
+        "run_text": ":",
+        "style": "Heading 5"
+      },
+      {
+        "para_index": 3,
+        "run_text": "Dise\u00f1o y Desarrollo de una P\u00e1gina Web Informativa sobre el ",
+        "style": "Heading 5"
+      },
+      {
+        "para_index": 3,
+        "run_text": "Document",
+        "style": "Heading 5"
+      }
+    ],
+    "direct_paragraph_formatting": [
+      {
+        "para_index": 3,
+        "text": "Tema: Dise\u00f1o y Desarrollo de una P\u00e1gina Web Informativa sobre el Document Object Model (DOM).",
+        "style": "Heading 5"
+      },
+      {
+        "para_index": 4,
+        "text": "Descripci\u00f3n: Dise\u00f1ar y desarrollar una p\u00e1gina web con contenido informativo sobre el Document Object Model (DOM), aplica",
+        "style": "Heading 3"
+      },
+      {
+        "para_index": 17,
+        "text": "DATOS DE LA ASIGNATURA",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 18,
+        "text": "DATOS DE LA ASIGNATURA",
+        "style": "Body Text"
+      },
+      {
+        "para_index": 19,
+        "text": "Nombre(s) del Estudiante(s): ",
+        "style": "Body Text"
+      }
+    ]
+  },
+  "notes": [
+    "Direct formatting is not always wrong, but it often causes inconsistent output when templates change.",
+    "Heading-like paragraphs not using Heading styles can break TOC and accessibility."
+  ]
+}

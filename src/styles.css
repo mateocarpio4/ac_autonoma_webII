@@ -1,1 +1,112 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+:root {
+  --paper: #090c18;
+  --ink: #f5f7ff;
+  --muted: #8991aa;
+  --neon: #45f3ff;
+  --pink: #f02fa9;
+  --yellow: #ffe34d;
+  --line: #28304d;
+  --pixel: 'Press Start 2P', monospace;
+  --serif: 'Space Grotesk', sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Space Grotesk', sans-serif;
+  margin: 0;
+  background-image:
+    linear-gradient(rgba(69, 243, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(69, 243, 255, 0.025) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+.page-shell {
+  margin: 0 auto;
+  max-width: 1280px;
+  padding: clamp(3rem, 7vw, 7rem) clamp(1.25rem, 5vw, 5rem);
+}
+.eyebrow {
+  color: var(--neon);
+  font-family: var(--pixel);
+  font-size: 0.58rem;
+  letter-spacing: 0.12em;
+  line-height: 1.8;
+  text-transform: uppercase;
+}
+.display-title {
+  font-family: var(--pixel);
+  font-size: clamp(2.3rem, 6vw, 5.5rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+  margin: 1rem 0;
+}
+.lead {
+  color: var(--muted);
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  line-height: 1.7;
+  max-width: 650px;
+}
+.primary-link {
+  background: var(--pink);
+  border: 0;
+  box-shadow: 5px 5px 0 #6c1053;
+  color: white;
+  cursor: pointer;
+  display: inline-block;
+  font-family: var(--pixel);
+  font-size: 0.58rem;
+  letter-spacing: 0.06em;
+  padding: 1rem 1.3rem;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.primary-link:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 #6c1053;
+}
+.field {
+  display: grid;
+  gap: 0.5rem;
+}
+.field label {
+  font-family: var(--pixel);
+  font-size: 0.55rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.field input,
+.field textarea {
+  background: #0c1122;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--ink);
+  font-size: 1rem;
+  outline: none;
+  padding: 0.9rem 1rem;
+  width: 100%;
+}
+.field input:focus,
+.field textarea:focus {
+  border-color: var(--neon);
+  box-shadow: 0 0 0 2px rgba(69, 243, 255, 0.12);
+}
+.error {
+  color: #ff6bbf;
+  font-size: 0.78rem;
+}

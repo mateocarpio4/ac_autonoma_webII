@@ -1,0 +1,56 @@
+<section class="contact page-shell">
+  <div class="intro">
+    <span class="eyebrow">Canal abierto</span>
+    <h1 class="display-title">¿Jugamos<br />otra <em>ronda?</em></h1>
+    <p class="lead">
+      Recomiéndanos un clásico, reporta un error o cuéntanos cuál fue tu primera consola.
+    </p>
+    <div class="details">
+      <p><span>Correo</span>hola&#64;arcade84.gg</p>
+      <p><span>Base</span>Quito, Ecuador</p>
+      <p><span>Estado</span><b>● ONLINE</b></p>
+    </div>
+  </div>
+
+  <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+    <div class="form-header">
+      <span>FORM_01</span>
+      <strong>TRANSMISIÓN SEGURA</strong>
+      <i aria-hidden="true"></i>
+    </div>
+
+    <div class="field">
+      <label for="name">Nombre del jugador</label>
+      <input id="name" formControlName="name" placeholder="Tu alias" />
+      @if (form.controls.name.touched && form.controls.name.invalid) {
+        <small class="error">Ingresa al menos 2 caracteres.</small>
+      }
+    </div>
+
+    <div class="field">
+      <label for="email">Correo electrónico</label>
+      <input id="email" type="email" formControlName="email" placeholder="player@correo.com" />
+      @if (form.controls.email.touched && form.controls.email.invalid) {
+        <small class="error">Ingresa un correo válido.</small>
+      }
+    </div>
+
+    <div class="field">
+      <label for="message">Transmisión</label>
+      <textarea
+        id="message"
+        formControlName="message"
+        rows="5"
+        placeholder="Escribe tu mensaje..."
+      ></textarea>
+      @if (form.controls.message.touched && form.controls.message.invalid) {
+        <small class="error">El mensaje debe tener al menos 10 caracteres.</small>
+      }
+    </div>
+
+    <button class="primary-link" type="submit"><span>Enviar transmisión</span><b>→</b></button>
+    @if (sent()) {
+      <p class="success" role="status">✓ MENSAJE RECIBIDO. Gracias, jugador.</p>
+    }
+  </form>
+</section>

@@ -1,0 +1,16 @@
+<header class="site-header">
+  <a class="brand" routerLink="/home" aria-label="Arcade 84, inicio"
+    ><span class="brand-mark">A</span><span>ARCADE<span class="accent">84</span></span></a
+  >
+  <nav aria-label="Navegación principal">
+    <a routerLink="/home" routerLinkActive="active">Inicio</a
+    ><a routerLink="/nosotros" routerLinkActive="active">Nosotros</a
+    ><a routerLink="/galeria" routerLinkActive="active">Juegos</a
+    ><a routerLink="/contacto" routerLinkActive="active">Contacto</a>
+  </nav>
+  @if (auth.isAuthenticated()) {
+    <button class="session-button" type="button" (click)="cerrarSesion()">Salir</button>
+  } @else {
+    <a class="session-button" routerLink="/login">Ingresar</a>
+  }
+</header>
